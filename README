@@ -55,8 +55,8 @@
 │   ├── gtk4-4.14.5-3.azl3.x86_64.rpm
 │   ├── gtk4-demos-4.14.5-3.azl3.x86_64.rpm
 │   ├── gtk4-layer-shell-1.0.3-1.azl3.x86_64.rpm
-│   ├── gtkhash-1.4-1.azl3.x86_64.rpm
-│   ├── gtkhash-thunar-1.4-1.azl3.x86_64.rpm
+│   ├── gtkhash-1.5-1.azl3.x86_64.rpm
+│   ├── gtkhash-thunar-1.5-1.azl3.x86_64.rpm
 │   ├── gtkmm4-4.14.0-1.azl3.x86_64.rpm
 │   ├── gtksourceview3-3.24.11-2.azl3.x86_64.rpm
 │   ├── gtksourceview4-4.8.4-2.azl3.x86_64.rpm
